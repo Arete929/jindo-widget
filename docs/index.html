@@ -148,6 +148,7 @@
   .tab h3 { display: flex; align-items: center; gap: 8px; font-size: 16px; margin-bottom: 3px; }
   .tab h3 .kbd { font-size: 12px; }
   .tab p { margin-bottom: 9px; }
+  .tab .shot.wid { max-width: 440px; width: 100%; }
   .tab a { display: block; }
 </style>
 </head>
@@ -156,7 +157,7 @@
   <div class="brand">
     <img src="logo.png" alt="혜원이지 로고" width="56" height="56">
     <h1>혜원이지</h1>
-    <span class="vbadge" id="vtop"><!--VER-->2.10.90<!--/VER--></span>
+    <span class="vbadge" id="vtop"><!--VER-->2.10.91<!--/VER--></span>
   </div>
   <div class="sub">주간업무 · 시간표 · 학사일정 · 급식 · 학생기록 · 도구상자 — PC 는 바탕화면 한 창에서, 폰은 홈 화면 앱으로</div>
 
@@ -178,7 +179,7 @@
   <div class="hero">
     <a class="dl" id="dl"
        href="https://github.com/Arete929/jindo-widget/releases/latest">Windows 용 내려받기</a>
-    <span class="ver" id="ver">판 <b><!--VER-->2.10.90<!--/VER--></b> · <!--SIZE-->95MB<!--/SIZE--> · <!--DATE-->2026. 12. 01<!--/DATE--></span>
+    <span class="ver" id="ver">판 <b><!--VER-->2.10.91<!--/VER--></b> · <!--SIZE-->95MB<!--/SIZE--> · <!--DATE-->2026. 12. 01<!--/DATE--></span>
   </div>
 
   <div class="card">
@@ -216,16 +217,15 @@
       <li>필요하면 설정에서 <b>수업 알림</b>(수업 시작 전에 알려 주기)과 <b>급식지도 순서표</b>(내 차례 미리 보기)도 켭니다</li>
     </ol>
     <p>창을 닫아도 꺼지지 않고 <b>작업표시줄 오른쪽 아래</b>에 남아 있습니다.
-       제목 줄의 <b>⤢</b> 를 누르면 <b>넓은 창</b>으로 크게 볼 수 있습니다.</p>
+       창은 바탕화면에 떠 있는 <b>위젯 하나</b>이고, 위쪽 탭 줄에서 화면을 고릅니다.</p>
   </div>
 
   <div class="card">
     <h2>단축키</h2>
     <p>혜원이지 창을 누른 뒤 쓰세요. 글을 적는 칸에 있을 때는 글자로 들어가므로 먹지 않습니다.</p>
     <table class="keys">
-      <tr><td><span class="kbd">1</span> ~ <span class="kbd">8</span></td>
-          <td><b>그 번째 탭으로 곧장</b> — 넓은 창은 왼쪽 메뉴 위에서부터(대시보드가 1),
-              작은 창은 위쪽 탭 왼쪽부터 셉니다. 아래 «화면 둘러보기» 의 숫자가 넓은 창 기준입니다</td></tr>
+      <tr><td><span class="kbd">1</span> ~ <span class="kbd">7</span></td>
+          <td><b>그 번째 탭으로 곧장</b> — 위쪽 탭 왼쪽부터 셉니다. 아래 «화면 둘러보기» 의 숫자와 같습니다</td></tr>
       <tr><td><span class="kbd">Tab</span> / <span class="kbd">Shift</span>+<span class="kbd">Tab</span></td>
           <td><b>다음 탭 / 앞 탭</b></td></tr>
       <tr><td><span class="kbd">`</span></td>
@@ -292,47 +292,42 @@
 
   <div class="card" id="tour">
     <h2>화면 둘러보기</h2>
-    <p>넓은 창으로 본 모습입니다. 그림 속 이름·자료는 <b>보여 드리려고 지어낸 것</b>입니다. 그림을 누르면 크게 보입니다.</p>
+    <p>위젯으로 본 모습입니다. 그림 속 이름·자료는 <b>보여 드리려고 지어낸 것</b>입니다. 그림을 누르면 크게 보입니다.</p>
     <div class="tabs">
       <div class="tab">
-        <h3><span class="kbd">1</span> 대시보드</h3>
-        <p>오늘 볼 것을 한눈에. «✎ 편집하기» 로 카드 차례와 크기를 바꾸고, 자주 쓰는 화면은 ☆ 를 눌러 맨 위로 모아 둡니다.</p>
-        <a href="img/tab-home.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-home.png" loading="lazy" alt="대시보드 화면"></a>
-      </div>
-      <div class="tab">
-        <h3><span class="kbd">2</span> 주간업무</h3>
+        <h3><span class="kbd">1</span> 주간업무</h3>
         <p>표·들여쓰기까지 원문 그대로. 지난 주·다음 주도 넘겨 보고, 인쇄도 됩니다.</p>
-        <a href="img/tab-work.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-work.png" loading="lazy" alt="주간업무 화면"></a>
+        <a href="img/tab-work.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-work.png" loading="lazy" alt="주간업무 화면"></a>
       </div>
       <div class="tab">
-        <h3><span class="kbd">3</span> 학사일정</h3>
-        <p>3월부터 이듬해 2월까지 한 줄로 이어서 봅니다.</p>
-        <a href="img/tab-cal.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-cal.png" loading="lazy" alt="학사일정 화면"></a>
-      </div>
-      <div class="tab">
-        <h3><span class="kbd">4</span> 급식</h3>
-        <p>나이스에서 가져온 식단을 주 단위로 넘겨 봅니다. 오늘이 강조되고, 날짜나 선생님 이름으로 찾을 수 있습니다.</p>
-        <a href="img/tab-meal.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-meal.png" loading="lazy" alt="급식 화면"></a>
-      </div>
-      <div class="tab">
-        <h3><span class="kbd">5</span> 컴시간</h3>
+        <h3><span class="kbd">2</span> 컴시간</h3>
         <p>내 시간표와 학급 시간표. 이번 주 바뀐 수업(보강·교체)까지 반영됩니다.</p>
-        <a href="img/tab-comci.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-comci.png" loading="lazy" alt="컴시간 화면"></a>
+        <a href="img/tab-comci.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-comci.png" loading="lazy" alt="컴시간 화면"></a>
+      </div>
+      <div class="tab">
+        <h3><span class="kbd">3</span> 진도표</h3>
+        <p>학기 전체를 교시 × 요일 격자로. 칸을 눌러 그 자리에서 적습니다.</p>
+        <a href="img/tab-grid.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-grid.png" loading="lazy" alt="진도표 화면"></a>
+      </div>
+      <div class="tab">
+        <h3><span class="kbd">4</span> 학사일정</h3>
+        <p>3월부터 이듬해 2월까지 한 줄로 이어서 봅니다.</p>
+        <a href="img/tab-cal.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-cal.png" loading="lazy" alt="학사일정 화면"></a>
+      </div>
+      <div class="tab">
+        <h3><span class="kbd">5</span> 급식</h3>
+        <p>나이스에서 가져온 식단을 주 단위로 넘겨 봅니다. 오늘이 강조되고, 날짜나 선생님 이름으로 찾을 수 있습니다.</p>
+        <a href="img/tab-meal.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-meal.png" loading="lazy" alt="급식 화면"></a>
       </div>
       <div class="tab">
         <h3><span class="kbd">6</span> 학생기록</h3>
         <p>학급 → 학생 → 분류로 적어 두고, 나중에 통계로 모아 봅니다.</p>
-        <a href="img/tab-rec.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-rec.png" loading="lazy" alt="학생기록 화면"></a>
+        <a href="img/tab-rec.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-rec.png" loading="lazy" alt="학생기록 화면"></a>
       </div>
       <div class="tab">
         <h3><span class="kbd">7</span> 도구상자</h3>
         <p>PDF 편집기·사진 줄이기·한글 용량 줄이기 같은 도구와, 내 바로가기·학교에서 함께 쓰는 앱을 한곳에. 나눠 드린 웹앱은 저절로 목록에 뜹니다.</p>
-        <a href="img/tab-link.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-link.png" loading="lazy" alt="도구상자 화면"></a>
-      </div>
-      <div class="tab">
-        <h3><span class="kbd">8</span> 진도표</h3>
-        <p>학기 전체를 교시 × 요일 격자로. 칸을 눌러 그 자리에서 적습니다.</p>
-        <a href="img/tab-grid.png" target="_blank" rel="noopener"><img class="shot" src="img/tab-grid.png" loading="lazy" alt="진도표 화면"></a>
+        <a href="img/tab-link.png" target="_blank" rel="noopener"><img class="shot wid" src="img/tab-link.png" loading="lazy" alt="도구상자 화면"></a>
       </div>
     </div>
     <p>안 쓰는 탭은 설정에서 꺼 두거나 순서를 바꿀 수 있습니다. 그러면 숫자도 그 순서를 따릅니다.</p>
@@ -341,6 +336,8 @@
   <div class="card">
     <h2>최근 새로워진 것</h2>
     <ul class="newlist">
+      <li><span class="tag">NEW</span><b>위젯 하나로</b> — 넓게 보기(왼쪽 차림표·대시보드)를 없앴습니다. 지난번에 넓게 보기로 쓰셨어도 이제 위젯으로 열립니다</li>
+      <li><span class="tag">NEW</span><b>화면 맨 아래 판 번호</b> — 지금 쓰는 판과 배포 시각이 위젯 맨 아래에 나옵니다</li>
       <li><span class="tag">NEW</span><b>한글 용량 줄이기</b> — 한글(HWP·HWPX) 파일 안의 그림만 줄여 5MB 미만으로. 공문서에 첨부할 때 쓰세요. 원본은 그대로 둡니다</li>
       <li><span class="tag">NEW</span><b>«바로가기» 가 «도구상자» 로</b> — 도구, 내 바로가기, 학교에서 함께 쓰는 앱이 한 화면에. 학교 바로가기는 청록 타일로 구분되고, 끌어서 차례를 바꿀 수 있습니다</li>
       <li><span class="tag">NEW</span><b>PDF 편집기에 끌어다 놓기</b> — PDF 파일을 창 어디든 끌어다 놓으면 지금 하던 작업에 바로 들어갑니다</li>
